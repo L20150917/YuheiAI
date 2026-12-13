@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>YuheiAI</RootNamespace>
+    <AssemblyName>yuhei</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Yuhei Studio</Authors>
+    <Description>YuheiAI - a cross-platform AI chat client written in C#/.NET.</Description>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Allow running on newer runtimes (8.0 -> 9.0/10.0) without re-publishing. -->
+    <RollForward>LatestMajor</RollForward>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+
+</Project>
