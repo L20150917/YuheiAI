@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+dist/
+publish/
+out/
+release/
+
+# .NET user files
+*.user
+*.suo
+.vs/
+.vscode/
+
+# Logs and OS noise
+*.log
+.DS_Store
+Thumbs.db
+
+# Local secrets
+*.env
+.env
