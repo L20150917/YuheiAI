@@ -1,6 +1,6 @@
 # YuheiAI
 
-**English** · [简体中文](#简体中文)
+**English** · [简体中文](#简体中文) · [📖 Full manual / 完整手册](HELP.md)
 
 > A cross-platform AI chat client written in C# / .NET.
 > One single-file binary for **macOS**, **Linux** and **Windows** — no runtime required.
@@ -205,6 +205,8 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 ## 简体中文
+
+> 完整的命令、参数与排错说明见 **[HELP.md](HELP.md)**。
 
 > 一个用 **C# / .NET** 从零编写的跨平台 AI 对话客户端。
 > 单文件二进制，**macOS**、**Linux**、**Windows** 都能直接跑，不需要装运行时。
