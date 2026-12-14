@@ -67,8 +67,10 @@ public static class Program
               yuhei                      start interactive chat
               yuhei "your question"      ask once and exit
               echo "text" | yuhei        read the prompt from stdin
-              yuhei --version            print version
+              yuhei --repl               force interactive mode (stdin is a pipe)
               yuhei --no-color           disable ANSI colours
+              yuhei --version            print version
+              yuhei --help               this page
 
             Environment:
               YUHEI_API_KEY              API key (falls back to OPENAI_API_KEY)
@@ -76,8 +78,23 @@ public static class Program
               YUHEI_MODEL                model name
               YUHEI_TEMPERATURE          sampling temperature
 
-            Config file:
-              ~/.yuhei/config.json
+            Commands (inside the chat):
+              /new            start a fresh conversation      (/clear)
+              /model <name>   switch model (persisted)
+              /temp <0-2>     set temperature (persisted)
+              /save           save the transcript (JSON)
+              /export [path]  export the transcript (Markdown)
+              /tokens         estimate context size
+              /config         show current settings
+              /help           list commands                   (/?) 
+              /exit           save and quit                   (/quit, /q; Ctrl+D)
+
+            Files:
+              ~/.yuhei/config.json       settings
+              ~/.yuhei/history/*.json    one file per session
+
+            Full manual in Chinese and English / 中英文完整手册:
+              HELP.md  (https://github.com/L20150917/YuheiAI/blob/main/HELP.md)
             """);
     }
 
