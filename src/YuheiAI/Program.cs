@@ -220,7 +220,7 @@ public static class Program
                 var outPath = arg.Length > 0
                     ? arg
                     : Path.Combine(Environment.CurrentDirectory, $"yuhei-{_session.Id}.md");
-                File.WriteAllText(outPath, _session.ToMarkdown(), Encoding.UTF8);
+                File.WriteAllText(outPath, _session.ToMarkdown(), new UTF8Encoding(false));
                 Ui.Info($"exported → {outPath}");
                 return true;
 
