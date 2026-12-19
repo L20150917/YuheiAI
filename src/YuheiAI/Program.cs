@@ -169,7 +169,7 @@ public static class Program
               /export [path]  export the transcript (Markdown)
               /tokens         estimate context size
               /config         show current settings
-              /help           list commands                   (?)
+              /help           list commands                   (/help)
               /exit           save and quit                   (/quit, /q; Ctrl+D)
 
             Files:
